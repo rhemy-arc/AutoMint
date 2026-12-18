@@ -2,15 +2,15 @@
   "name": "automint-indexer",
   "version": "0.1.0",
   "private": true,
-  "description": "AutoMint Soroban event indexer — streams contract events into SQLite and serves aggregate ops figures (#563)",
+  "description": "AutoMint Soroban event indexer \u2014 streams contract events into SQLite and serves aggregate ops figures (#563)",
   "type": "module",
   "engines": {
     "node": ">=20"
   },
   "scripts": {
-    "dev": "tsx watch src/index.ts",
-    "build": "tsc -p tsconfig.json",
-    "start": "node dist/index.js",
+    "dev": "node init && tsx watch src/index.ts",
+    "build": "node init && tsc -p tsconfig.json",
+    "start": "node init && node dist/index.js",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest"

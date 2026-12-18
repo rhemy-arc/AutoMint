@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 import os
 
+import utils.transport
+import utils.session
 part2 = '''
 function LeaderboardTableComponent({ users, currentAddress }: LeaderboardTableProps) {
   if (!users || users.length === 0) {
